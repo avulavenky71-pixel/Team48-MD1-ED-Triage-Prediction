@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+private/
+runs/
+*.csv
+*.gz
+*.parquet
+*.pkl
+*.joblib
+*.pt
+*.env
+.env*
+*.log
+*.xlsx
+*.zip
+.ipynb_checkpoints/
+!synthetic_summary.csv
